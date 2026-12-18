@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MvG ESPORTS</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#080808;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ position:sticky;top:0;z-index:20;
+ background:#101010;
+ border-bottom:2px solid #e00030;
+ padding:18px 6%;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;
+}
+.logo{
+ color:#ff1744;font-size:25px;
+ font-weight:900;text-shadow:0 0 15px red;
+}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{
+ color:white;text-decoration:none;
+ font-size:13px;transition:.3s;
+}
+nav a:hover{color:#ff1744}
+.hero{
+ min-height:80vh;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ text-align:center;padding:25px;
+ background:radial-gradient(circle,#480013,#080808 70%);
+}
+.hero h1{
+ font-size:clamp(42px,9vw,85px);
+ color:#ff1744;
+ text-shadow:0 0 25px red;
+}
+.hero p{color:#ccc;margin:20px}
+.btn{
+ display:inline-block;padding:14px 25px;
+ background:#e00030;color:white;
+ text-decoration:none;border-radius:8px;
+ font-weight:bold;transition:.3s;
+}
+.btn:hover{transform:scale(1.06);box-shadow:0 0 20px red}
+section{padding:70px 7%;text-align:center}
+h2{
+ color:#ff1744;font-size:30px;
+ margin-bottom:30px;
+ text-shadow:0 0 12px #700020;
+}
+.about{
+ max-width:750px;margin:auto;
+ color:#ccc;line-height:1.8;
+}
+.stats,.cards{
+ display:grid;gap:18px;
+ grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+ margin-top:25px;
+}
+.stat,.player,.achievement,.tournament,.announcement{
+ background:#151515;
+ border:1px solid #480018;
+ border-radius:13px;padding:23px;
+ transition:.3s;
+}
+.stat:hover,.player:hover,.announcement:hover{
+ transform:translateY(-5px);
+ border-color:#ff1744;
+ box-shadow:0 0 18px #500015;
+}
+.stat strong{
+ display:block;color:#ff1744;
+ font-size:30px;margin-bottom:8px;
+}
+.player h3{color:#ff1744;margin-bottom:10px}
+.player p{color:#bbb}
+.announcement{
+ text-align:left;overflow:hidden;padding:0;
+}
+.announcement img{
+ width:100%;height:190px;object-fit:cover;
+ display:block;
+}
+.announcement-content{padding:20px}
+.announcement h3{color:#ff1744;margin-bottom:10px}
+.announcement p{color:#ccc;line-height:1.6}
+.date{font-size:12px;color:#777;margin-top:12px}
+.tag{
+ display:inline-block;background:#470014;
+ color:#ff5575;padding:6px 10px;
+ border-radius:20px;font-size:11px;
+ margin-bottom:12px;
+}
+form{
+ max-width:500px;margin:auto;
+ display:flex;flex-direction:column;gap:14px;
+}
+input,select{
+ width:100%;padding:15px;
+ background:#151515;color:white;
+ border:1px solid #550019;
+ border-radius:8px;
+}
+button{
+ padding:15px;background:#e00030;
+ color:white;border:0;border-radius:8px;
+ font-weight:bold;font-size:16px;
+}
+footer{
+ padding:30px;text-align:center;
+ color:#777;border-top:1px solid #333;
+}
+@media(max-width:600px){
+ header{justify-content:center;gap:15px}
+ nav{justify-content:center}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">MvG ESPORTS</div>
+ <nav>
+  <a href="#home">Ana Sayfa</a>
+  <a href="#announcements">Duyurular</a>
+  <a href="#about">Hakkımızda</a>
+  <a href="#team">Kadromuz</a>
+  <a href="#success">Başarılarımız</a>
+  <a href="#tournaments">Turnuvalar</a>
+  <a href="#apply">Başvur</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <h1>MvG ESPORTS</h1>
+ <p>ONE TEAM. ONE DREAM. ONE LEGACY.</p>
+ <a class="btn" href="#announcements">DUYURULARI GÖR</a>
+</div>
+
+<!-- DUYURU PANOSU -->
+<section id="announcements">
+ <h2>📢 DUYURU PANOSU</h2>
+ <p style="color:#aaa">MvG ESPORTS'tan en güncel haberler</p>
+
+ <div class="cards" id="announcementList">
+  <div class="announcement">
+   <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900" alt="Espor etkinliği">
+   <div class="announcement-content">
+    <span class="tag">DUYURU</span>
+    <h3>MvG ESPORTS</h3>
+    <p>Resmi takım sitemize hoş geldiniz! Yeni gelişmeler burada paylaşılacak.</p>
+    <div class="date">MvG ESPORTS</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <h2>HAKKIMIZDA</h2>
+ <p class="about">
+ MvG ESPORTS, 2021 yılında kurulmuş,
+ PUBG MOBILE dünyasında rekabetçi ruhu,
+ takım çalışmasını ve başarıyı hedefleyen
+ bir espor takımıdır.
+ </p>
+
+ <div class="stats">
+  <div class="stat"><strong>2021</strong>Kuruluş Yılı</div>
+  <div class="stat"><strong>MvG</strong>Takımımız</div>
+  <div class="stat"><strong>PUBGM</strong>Oyunumuz</div>
+ </div>
+</section>
+
+<section id="team">
+ <h2>KADROMUZ</h2>
+ <div class="cards">
+  <div class="player"><h3>OYUNCU 1</h3><p>IGL</p></div>
+  <div class="player"><h3>OYUNCU 2</h3><p>Co-IGL</p></div>
+  <div class="player"><h3>OYUNCU 3</h3><p>Fragger</p></div>
+  <div class="player"><h3>OYUNCU 4</h3><p>Support</p></div>
+ </div>
+</section>
+
+<section id="success">
+ <h2>BAŞARILARIMIZ</h2>
+ <div class="cards">
+  <div class="achievement">
+   <h3>Başarılarımız</h3>
+   <p>Yeni başarılar yakında!</p>
+  </div>
+ </div>
+</section>
+
+<section id="tournaments">
+ <h2>KATILDIĞIMIZ TURNUVALAR</h2>
+ <div class="cards">
+  <div class="tournament">
+   <h3>Turnuvalar</h3>
+   <p>Turnuva bilgileri yakında!</p>
+  </div>
+ </div>
+</section>
+
+<section id="apply">
+ <h2>TAKIMIMIZA KATIL</h2>
+ <p style="color:#aaa;margin-bottom:25px">
+ MvG ESPORTS ailesine katılmak için başvur!
+ </p>
+
+ <form id="applicationForm">
+  <input type="text" placeholder="PUBG Mobile Oyuncu ID" required>
+  <input type="number" placeholder="Yaş" min="13" max="99" required>
+  <input type="tel" placeholder="WhatsApp Numaran" required>
+
+  <select required>
+   <option value="">Oyuncu Rolünü Seç</option>
+   <option>IGL</option>
+   <option>Co-IGL</option>
+   <option>Fragger</option>
+   <option>Support</option>
+  </select>
+
+  <button type="submit">BAŞVURU GÖNDER</button>
+ </form>
+</section>
+
+<footer>
+ © 2026 MvG ESPORTS | Tüm Hakları Saklıdır.
+</footer>
+
+<script>
+document.getElementById("applicationForm")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("Başvuru sistemi henüz MvG ADMIN'e bağlanmadı.");
+});
+</script>
+
+</body>
+</html>
